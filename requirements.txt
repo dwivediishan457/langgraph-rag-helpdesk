@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-ollama
+faiss-cpu
+pypdf
+langchain-text-splitters
+langgraph
+langchain-google-genai
